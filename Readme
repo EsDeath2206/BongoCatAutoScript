@@ -1,0 +1,36 @@
+# 🎵 Bongo Cat Auto Clicker – Logitech G HUB
+
+## 📌 Description
+Ce script **Lua** permet d’automatiser les clics gauches de la souris (**auto-clicker**) via **Logitech G HUB**.  
+Inspiré de l’effet **Bongo Cat 🐱**, il clique automatiquement comme un petit chat qui tape sur le clavier.  
+
+Le script fonctionne avec un **toggle ON/OFF** grâce à la touche **F1**.  
+Une fois activé, il répète des clics jusqu’à ce que tu rappuies sur F1 pour l’arrêter.  
+
+---
+
+## ⚙️ Fonctionnalités
+- ✅ Auto-click gauche **en boucle**.  
+- ✅ Activation/Désactivation avec **F1** (toggle).  
+- ✅ Vitesse réglable (`delay` en millisecondes).  
+- ✅ Compatible avec **Logitech G HUB**.  
+- ✅ Script léger et modifiable (touche, vitesse, bouton souris).  
+
+---
+
+## 📥 Installation
+1. Ouvre **Logitech G HUB**.  
+2. Va dans ton **profil de jeu** (ou crée-en un).  
+3. Clique sur **Scripts** (icône `{}` en bas à gauche).  
+4. Crée un **nouveau script Lua**.  
+5. Copie-colle le code du fichier `bongo_cat_autoclick.lua`.  
+6. Sauvegarde et teste en jeu.  
+
+---
+
+## 🖥️ Utilisation
+- **F1** → Active/Désactive l’auto-click.  
+- Le délai par défaut est fixé à **20 ms** (≈ 50 CPS).  
+- Tu peux modifier la vitesse en changeant la variable :
+  ```lua
+  local delay = 20 -- plus petit = plus rapide
